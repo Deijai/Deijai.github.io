@@ -6,7 +6,8 @@ Full Stack Developer: mobile com React Native e Expo, web com Angular e React, b
 
 ## Sobre o site
 
-- Página única em HTML, CSS e JavaScript puros, sem framework e sem build.
+- Três idiomas, uma página para cada: português (`/`), inglês (`/en/`) e espanhol (`/es/`), com troca no topo.
+- HTML, CSS e JavaScript puros, sem framework e sem build.
 - A seção de projetos busca os repositórios públicos ao vivo pela API do GitHub.
 - Os logos das tecnologias vêm do [skillicons.dev](https://skillicons.dev) e do [simple-icons](https://simpleicons.org).
 - Fontes: Big Shoulders Display, Instrument Sans e IBM Plex Mono (Google Fonts).

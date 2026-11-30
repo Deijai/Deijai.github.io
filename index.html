@@ -2,6 +2,11 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<link rel="canonical" href="https://deijai.github.io/">
+<link rel="alternate" hreflang="pt-BR" href="https://deijai.github.io/">
+<link rel="alternate" hreflang="en" href="https://deijai.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://deijai.github.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://deijai.github.io/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deijaí Miranda Almeida · Full Stack Developer</title>
 <meta name="description" content="Portfólio de Deijaí Miranda Almeida: apps mobile com React Native e Expo, web com Angular e React, back-end com Node e Java, e IA aplicada.">
@@ -40,7 +45,12 @@ nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;he
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font:500 13px var(--mono)}
 nav ul a{text-decoration:none;color:var(--mute);transition:color .15s}
 nav ul a:hover{color:var(--sun)}
-@media(max-width:680px){nav ul li:not(:last-child){display:none}}
+@media(max-width:680px){nav ul{display:none}}
+
+.langs{display:flex;gap:6px}
+.lang{font:500 12px var(--mono);letter-spacing:.1em;border:1px solid var(--line);padding:6px 10px;text-decoration:none;color:var(--mute);transition:border-color .15s,color .15s}
+a.lang:hover{border-color:var(--sun);color:var(--sun)}
+.lang.on{background:var(--sun);border-color:var(--sun);color:#04141a}
 
 /* hero */
 .hero{padding-block:clamp(40px,8vw,96px) clamp(36px,6vw,64px)}
@@ -173,6 +183,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
       <li><a href="#projetos">projetos</a></li>
       <li><a href="#contato">contato</a></li>
     </ul>
+    <div class="langs" role="group" aria-label="Language"><span class="lang on" aria-current="true">PT</span><a class="lang" href="en/" hreflang="en" lang="en" title="English">EN</a><a class="lang" href="es/" hreflang="es" lang="es" title="Español">ES</a></div>
   </div>
 </nav>
 

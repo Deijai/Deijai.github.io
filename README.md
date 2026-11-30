@@ -1,0 +1,22 @@
+# Deijaí Miranda Almeida · Portfólio
+
+Site pessoal publicado em **https://deijai.github.io**.
+
+Full Stack Developer: mobile com React Native e Expo, web com Angular e React, back-end com Node e Java, e IA aplicada (agentes, RAG e MCP).
+
+## Sobre o site
+
+- Página única em HTML, CSS e JavaScript puros, sem framework e sem build.
+- A seção de projetos busca os repositórios públicos ao vivo pela API do GitHub.
+- Os logos das tecnologias vêm do [skillicons.dev](https://skillicons.dev) e do [simple-icons](https://simpleicons.org).
+- Fontes: Big Shoulders Display, Instrument Sans e IBM Plex Mono (Google Fonts).
+
+## Rodar localmente
+
+Abra o `index.html` no navegador. Não precisa instalar nada.
+
+## Contato
+
+- GitHub: [@Deijai](https://github.com/Deijai)
+- LinkedIn: [Deijaí Miranda Almeida](https://www.linkedin.com/in/deija%C3%AD-miranda-almeida-345784108/)
+- Blog: [divklass.com.br](https://divklass.com.br/)

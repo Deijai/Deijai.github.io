@@ -10,7 +10,7 @@ Full Stack Developer: mobile com React Native e Expo, web com Angular e React, b
 - HTML, CSS e JavaScript puros, sem framework e sem build.
 - A seção de projetos busca os repositórios públicos ao vivo pela API do GitHub.
 - Os logos das tecnologias vêm do [skillicons.dev](https://skillicons.dev) e do [simple-icons](https://simpleicons.org).
-- Fontes: Big Shoulders Display, Instrument Sans e IBM Plex Mono (Google Fonts).
+- Fontes: Outfit e IBM Plex Mono (Google Fonts). Cores inspiradas na paleta da TOTVS.
 
 ## Rodar localmente
 

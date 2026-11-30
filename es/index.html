@@ -13,17 +13,17 @@
 <meta property="og:title" content="Deijaí Miranda Almeida · Full Stack Developer">
 <meta property="og:description" content="Mobile, web, back-end e IA aplicada.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0a0b14">
+<meta name="theme-color" content="#002233">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: near-black ink ground, cyan accent, purple secondary (TOTVS-inspired palette). Giant condensed name, marquee, ruled sections like a printed spec sheet. */
+/* Layout: TOTVS palette: deep navy ground (#023), cyan #00dbff, purple #a44dff; Outfit type. Giant condensed name, marquee, ruled sections like a printed spec sheet. */
 :root{
-  --bg:#0a0b14; --bg2:#14162a; --line:#262a45; --fg:#f2f3fa; --mute:#9aa0bd;
+  --bg:#002233; --bg2:#04304a; --line:#0f4560; --fg:#f5f5f5; --mute:#9fc0cf;
   --sun:#00dbff; --blue:#a44dff;
-  --display:'Big Shoulders Display','Arial Narrow',Impact,sans-serif;
-  --body:'Instrument Sans','Segoe UI',system-ui,sans-serif;
+  --display:'Outfit','Segoe UI',system-ui,sans-serif;
+  --body:'Outfit','Segoe UI',system-ui,sans-serif;
   --mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
   color-scheme:dark;
 }
@@ -38,9 +38,9 @@ a{color:inherit}
 .label{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:#0a0b14ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:20;background:#002233ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:58px}
-.logo{font:900 22px var(--display);letter-spacing:.04em;text-decoration:none;text-transform:uppercase}
+.logo{font:700 22px var(--display);letter-spacing:-.01em;text-decoration:none}
 .logo b{color:var(--blue)}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font:500 13px var(--mono)}
 nav ul a{text-decoration:none;color:var(--mute);transition:color .15s}
@@ -57,7 +57,7 @@ a.lang:hover{border-color:var(--sun);color:var(--sun)}
 .hero .label{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:18px}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sun);margin-right:8px;animation:pulse 2s infinite}
 @keyframes pulse{50%{opacity:.25}}
-h1{font:900 clamp(3.6rem,15.5vw,12.5rem)/.84 var(--display);text-transform:uppercase;letter-spacing:-.01em;margin:0}
+h1{font:600 clamp(3rem,12.5vw,10.5rem)/.95 var(--display);letter-spacing:-.04em;margin:0}
 h1 span{display:block}
 h1 .alt{color:transparent;-webkit-text-stroke:2px var(--blue)}
 h1 .sun{color:var(--sun)}
@@ -74,7 +74,7 @@ h1 .sun{color:var(--sun)}
 /* marquee */
 .marq{border-block:1px solid var(--line);background:var(--sun);color:#04141a;overflow:hidden;white-space:nowrap}
 .marq div{display:inline-flex;gap:0;animation:run 38s linear infinite;padding-block:12px}
-.marq span{font:900 22px var(--display);text-transform:uppercase;letter-spacing:.06em;padding-right:28px}
+.marq span{font:600 20px var(--display);letter-spacing:.01em;padding-right:28px}
 .marq span::after{content:"/";padding-left:28px;opacity:.5}
 @keyframes run{to{transform:translateX(-50%)}}
 
@@ -82,8 +82,8 @@ h1 .sun{color:var(--sun)}
 section{padding-block:clamp(56px,9vw,104px);border-bottom:1px solid var(--line)}
 .sec{display:grid;grid-template-columns:200px 1fr;gap:28px 48px}
 .sec>.label{padding-top:10px}
-h2{font:900 clamp(2.2rem,5.6vw,4rem)/.95 var(--display);text-transform:uppercase;margin:0 0 22px;text-wrap:balance}
-.sec p{margin:0 0 16px;color:#d2d6ea;max-width:60ch}
+h2{font:600 clamp(2rem,5vw,3.4rem)/1.05 var(--display);letter-spacing:-.025em;margin:0 0 22px;text-wrap:balance}
+.sec p{margin:0 0 16px;color:#d6e6ee;max-width:60ch}
 @media(max-width:820px){.sec{grid-template-columns:1fr}}
 
 .facts{margin-top:30px;border-top:1px solid var(--line)}
@@ -99,8 +99,8 @@ dl.facts{margin-block:30px 0}
 .col{padding:26px 24px 28px;border-right:1px solid var(--line);min-width:0;transition:background .2s}
 .col:last-child{border-right:0}
 .col:hover{background:var(--bg2)}
-.col h3{font:900 34px/1 var(--display);text-transform:uppercase;margin:0 0 10px;color:var(--blue)}
-.col p{font-size:.98rem;color:#d2d6ea;margin:0 0 18px}
+.col h3{font:600 30px/1.1 var(--display);letter-spacing:-.02em;margin:0 0 10px;color:var(--blue)}
+.col p{font-size:.98rem;color:#d6e6ee;margin:0 0 18px}
 .col ul{list-style:none;margin:0;padding:0;font:13px/2 var(--mono);color:var(--mute)}
 .col li::before{content:"→ ";color:var(--sun)}
 @media(max-width:860px){.build{grid-template-columns:1fr}.col{border-right:0;border-bottom:1px solid var(--line)}.col:last-child{border-bottom:0}}
@@ -120,15 +120,15 @@ dl.facts{margin-block:30px 0}
 .loop li{display:grid;grid-template-columns:44px 1fr;gap:8px;padding:16px 0;border-bottom:1px solid var(--line);opacity:.5;transition:opacity .3s}
 .loop li.on{opacity:1}
 .loop li.on .n{color:var(--sun)}
-.loop .n{font:900 30px/1 var(--display);color:var(--mute)}
+.loop .n{font:600 30px/1 var(--display);color:var(--mute)}
 .loop b{display:block;font:500 13px var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .loop span{color:var(--mute);font-size:.95rem}
-.code{background:#07080f;border:1px solid var(--line);min-width:0}
+.code{background:#001a29;border:1px solid var(--line);min-width:0}
 .code .bar{padding:10px 16px;border-bottom:1px solid var(--line);font:12px var(--mono);color:var(--mute);display:flex;justify-content:space-between}
-.code pre{margin:0;padding:18px;overflow-x:auto;font:13px/1.75 var(--mono);color:#dde0f2}
+.code pre{margin:0;padding:18px;overflow-x:auto;font:13px/1.75 var(--mono);color:#e4eff5}
 .code .l{display:block;padding-inline:18px;margin-inline:-18px;border-left:2px solid transparent;transition:background .3s,border-color .3s}
 .code .l.on{background:#00dbff14;border-left-color:var(--sun)}
-.k{color:#c58bff}.t{color:#00ffd4}.s{color:#feac0e}.c{color:#5b6288}.f{color:var(--sun)}
+.k{color:#c58bff}.t{color:#00ffd4}.s{color:#feac0e}.c{color:#5f8aa0}.f{color:var(--sun)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
 .tag{font:12px var(--mono);padding:6px 11px;border:1px solid var(--line);color:var(--mute)}
 @media(max-width:860px){.ai{grid-template-columns:1fr}}
@@ -138,14 +138,14 @@ dl.facts{margin-block:30px 0}
 .repo{display:flex;flex-direction:column;gap:10px;padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;min-width:0;transition:background .2s}
 .repo:hover{background:var(--bg2)}
 .repo:hover .name{color:var(--sun)}
-.repo .name{font:900 28px/1 var(--display);text-transform:uppercase;overflow-wrap:anywhere;transition:color .15s}
-.repo p{margin:0;color:#d2d6ea;font-size:.95rem;flex:1}
+.repo .name{font:600 24px/1.1 var(--display);letter-spacing:-.015em;overflow-wrap:anywhere;transition:color .15s}
+.repo p{margin:0;color:#d6e6ee;font-size:.95rem;flex:1}
 .repo .meta{display:flex;gap:16px;font:12px var(--mono);color:var(--mute)}
 .state{padding:26px;border:1px dashed var(--line);color:var(--mute);font:14px var(--mono)}
 .more{margin-top:26px}
 
 /* contact */
-.mail{display:block;font:900 clamp(2rem,8.4vw,6.4rem)/.95 var(--display);text-transform:none;letter-spacing:-.005em;overflow-wrap:anywhere;text-decoration:none;color:var(--fg);margin-bottom:26px;transition:color .15s}
+.mail{display:block;font:600 clamp(1.8rem,7.6vw,5.6rem)/1 var(--display);letter-spacing:-.035em;overflow-wrap:anywhere;text-decoration:none;color:var(--fg);margin-bottom:26px;transition:color .15s}
 .mail:hover{color:var(--sun)}
 .contact-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 #copy{background:none;cursor:pointer;color:var(--fg);font:inherit}
@@ -159,11 +159,11 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .grp{display:grid;grid-template-columns:190px 1fr;gap:14px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
 .grp>b{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding-top:10px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
-.tile{display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 8px 12px;border:1px solid var(--line);background:#0d0f1c;text-align:center;transition:transform .18s,border-color .18s,background .18s}
+.tile{display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 8px 12px;border:1px solid var(--line);background:#00293d;text-align:center;transition:transform .18s,border-color .18s,background .18s}
 .tile:hover{transform:translateY(-4px);border-color:var(--sun);background:var(--bg2)}
 .tile img,.tile .mono-ico{width:44px;height:44px;border-radius:10px}
 .tile .inv{filter:invert(1) brightness(1.1)}
-.tile .mono-ico{display:grid;place-items:center;background:#1d2140;font:900 26px var(--display);color:var(--sun)}
+.tile .mono-ico{display:grid;place-items:center;background:#0b4560;font:600 26px var(--display);color:var(--sun)}
 .tile span{font:500 12px var(--mono);color:var(--fg);overflow-wrap:anywhere}
 .tile.hot{border-color:#00dbff55}
 .tile.now{border-style:dashed}
@@ -269,7 +269,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   <div class="w">
     <div class="label" style="margin-bottom:14px">IA aplicada</div>
     <h2>Un agente es un loop</h2>
-    <p style="max-width:62ch;color:#d2d6ea;margin:0 0 34px">El modelo decide, una herramienta actúa y el resultado vuelve como contexto. Todo lo que importa en producción está alrededor de este loop: herramientas bien definidas, contexto ligero, límites de costo y evaluación.</p>
+    <p style="max-width:62ch;color:#d6e6ee;margin:0 0 34px">El modelo decide, una herramienta actúa y el resultado vuelve como contexto. Todo lo que importa en producción está alrededor de este loop: herramientas bien definidas, contexto ligero, límites de costo y evaluación.</p>
     <div class="ai">
       <ol class="loop" id="loop">
         <li class="on"><span class="n">1</span><div><b>Objetivo</b><span>El usuario describe la tarea en lenguaje natural.</span></div></li>
@@ -292,7 +292,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   <div class="w">
     <div class="label" style="margin-bottom:14px">Proyectos</div>
     <h2>Directo de mi GitHub</h2>
-    <p style="max-width:60ch;color:#d2d6ea;margin:0 0 30px">Mis repositorios más recientes, traídos en vivo. Todo lo demás está en mi perfil.</p>
+    <p style="max-width:60ch;color:#d6e6ee;margin:0 0 30px">Mis repositorios más recientes, traídos en vivo. Todo lo demás está en mi perfil.</p>
     <div id="repos" class="repos" aria-live="polite"></div>
     <div id="repo-state" class="state">Cargando repositorios de GitHub…</div>
     <div class="more"><a class="btn" href="https://github.com/Deijai?tab=repositories" target="_blank" rel="noopener">Todos los repositorios →</a></div>
